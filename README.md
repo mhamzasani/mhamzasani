@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I’m Hamza 👋
 
-<!--
-**mhamzasani/mhamzasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Software Engineer building reliable mobile, web, and backend systems.**
 
-Here are some ideas to get you started:
+I have over a decade of production experience designing and delivering software across enterprise, freelance, and product environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work focuses on maintainable architecture, predictable delivery, production stability, and pragmatic solutions that help users and businesses move faster.
+
+## Engineering
+
+* iOS development with Swift, SwiftUI, and UIKit
+* Android development with Kotlin
+* Web applications and backend systems
+* API architecture and third-party integrations
+* Payments, subscriptions, analytics, and cloud infrastructure
+* AI-powered applications and developer tools
+
+## Current Work
+
+* Building **PolyDebate AI**, an AI-powered decision-support platform
+* Developing independent mobile and web products
+* Delivering production systems for international clients and businesses
+
+## Selected Experience
+
+I have contributed to platforms across restaurant technology, logistics, travel rewards, vehicle tracking, blockchain analytics, and consumer applications.
+
+## Connect
+
+* Website: [onehamza.com](https://onehamza.com)
+---
+
+*Over a decade of engineering. Built for production.*
