@@ -31,3 +31,6 @@ I have contributed to platforms across restaurant technology, logistics, travel 
 ---
 
 *Over a decade of engineering. Built for production.*
+
+> **Note:** Much of my professional work is maintained in private, client-owned, or self-hosted Git repositories, so my public GitHub activity represents only a portion of my engineering work.
+
